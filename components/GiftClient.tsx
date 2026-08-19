@@ -384,6 +384,7 @@ export default function GiftClient({ data }: Props) {
               ref={videoRef}
               src="/videos/video.mp4" 
               controls 
+              playsInline /* دي الإضافة السحرية اللي بتمنع الموبايل يفتح الفيديو شاشة كاملة إجباري */
               controlsList="nodownload"
               className="square-video"
               poster="/images/video-poster.jpg" 
