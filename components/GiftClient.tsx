@@ -250,7 +250,6 @@ export default function GiftClient({ data }: Props) {
         <div className="content-wrapper center-content">
           <div className="letter-card">
             <div className="top-accent-sq"></div>
-            {/* تم إضافة dir="auto" للعناوين والرسالة والتوقيع */}
             <h2 className="letter-title" dir="auto">To my favorite person,</h2>
             
             <div className="letter-scroll-area">
@@ -307,7 +306,7 @@ export default function GiftClient({ data }: Props) {
 
       {/* ── SCREEN 7: OUR SONG (Apple Music Style) ── */}
       <div className={`screen ${screen === 'song' ? 'visible' : ''}`}>
-        <div className="content-wrapper">
+        <div className="content-wrapper center-content">
           
           <div className="player-container">
             <div className={`vinyl-record-container ${isSongPlaying ? 'vinyl-spin' : 'vinyl-paused'}`}>
@@ -368,7 +367,7 @@ export default function GiftClient({ data }: Props) {
             onEnded={() => setIsSongPlaying(false)}
           />
 
-          <button className="btn-primary" style={{ marginTop: '2rem' }} onClick={() => navigateTo('video')}>
+          <button className="btn-primary" style={{ marginTop: '1.2rem' }} onClick={() => navigateTo('video')}>
             Watch our memory →
           </button>
         </div>

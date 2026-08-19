@@ -162,20 +162,21 @@ html, body {
    ============================================= */
 .subtitle {
   color: #38bdf8; font-size: 0.75rem; text-transform: uppercase;
-  letter-spacing: 0.15em; margin-bottom: 0.8rem; font-weight: bold;
+  letter-spacing: 0.15em; margin-bottom: 1rem; font-weight: bold;
 }
 .gift-title {
   /* دمجنا خط Amiri للعناوين ليعطي طابع كلاسيكي فخم */
   font-family: 'Amiri', 'Georgia', serif; 
-  font-size: clamp(2.2rem, 6vw, 3.5rem);
-  color: white; line-height: 1.2; margin-bottom: 1rem;
+  font-size: clamp(2.5rem, 8vw, 3.5rem); /* كبرنا الخط عشان يطابق الصورة */
+  font-weight: bold;
+  color: white; line-height: 1.1; margin-bottom: 1.5rem;
 }
 .gift-title span { color: #38bdf8; font-style: italic; }
-.crown-icon { font-size: 1.8rem; margin-bottom: 0.8rem; }
-.dots { color: #1e3a8a; font-size: 1.2rem; letter-spacing: 0.5em; margin-bottom: 1rem; }
+.crown-icon { font-size: 2rem; margin-bottom: 0.5rem; }
+.dots { color: #1e3a8a; font-size: 1.5rem; letter-spacing: 0.5em; margin-bottom: 1rem; }
 .description {
   color: #64748b; font-style: italic; max-width: 450px;
-  line-height: 1.5; margin-bottom: 1.5rem; font-size: 1rem;
+  line-height: 1.6; margin-bottom: 2rem; font-size: 1rem;
 }
 
 /* Buttons */
@@ -306,5 +307,17 @@ html, body {
    ============================================= */
 @media (max-width: 480px) {
   .corners-overlay, .side-text { display: none; }
-  .content-wrapper { padding-top: 5vh; padding-bottom: 80px; } 
+  /* تقليل المساحات الفاضية عشان مفيش زرار يستخبى */
+  .content-wrapper { padding-top: 4vh; padding-bottom: 60px; } 
+  
+  /* تصغير حجم المشغل على الموبايل عشان الزرار اللي تحته يظهر بدون سكرول */
+  .player-container { margin: 1rem auto; max-width: 260px; }
+  .music-player-card { padding: 15px; }
+  .player-cover { margin-bottom: 12px; }
+  .timeline-container { margin-bottom: 12px; }
+  .player-controls { margin-bottom: 10px; gap: 20px; }
+  .play-pause-circle { width: 45px; height: 45px; }
+  
+  /* تصغير العناوين شوية عشان تناسب الموبايل وتكون زي الصورة */
+  .gift-title { font-size: 2.6rem; }
 }
