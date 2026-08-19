@@ -12,7 +12,6 @@ html, body {
   width: 100%; 
   height: 100%; 
   overflow: hidden; 
-  /* دمجنا خط Cairo ليكون الأساسي بدلاً من Nunito لوحده */
   font-family: 'Cairo', 'Nunito', sans-serif;
   background-color: #050b14; 
   color: #e2e8f0;
@@ -165,9 +164,8 @@ html, body {
   letter-spacing: 0.15em; margin-bottom: 1rem; font-weight: bold;
 }
 .gift-title {
-  /* دمجنا خط Amiri للعناوين ليعطي طابع كلاسيكي فخم */
   font-family: 'Amiri', 'Georgia', serif; 
-  font-size: clamp(2.5rem, 8vw, 3.5rem); /* كبرنا الخط عشان يطابق الصورة */
+  font-size: clamp(2.5rem, 8vw, 3.5rem); 
   font-weight: bold;
   color: white; line-height: 1.1; margin-bottom: 1.5rem;
 }
@@ -216,7 +214,6 @@ html, body {
   box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5); 
   display: flex; flex-direction: column; 
   height: 700px;
-  /* max-height: 80vh;  */
 }
 
 .top-accent-sq { width: 12px; height: 12px; background: #cbd5e1; margin: 0 auto 1.5rem; flex-shrink: 0; }
@@ -233,7 +230,6 @@ html, body {
 .letter-scroll-area::-webkit-scrollbar-track { background: #0f172a; border-radius: 4px; }
 .letter-scroll-area::-webkit-scrollbar-thumb { background: #38bdf8; border-radius: 4px; }
 
-/* تم تعديل المحاذاة (start) عشان تشتغل بشكل تلقائي مع العربي واللغات التانية حسب dir="auto" */
 .letter-body { color: #e2e8f0; line-height: 1.8; font-size: 1.05rem; white-space: pre-wrap; text-align: start; margin-bottom: 1rem; font-family: 'Cairo', 'Nunito', sans-serif; }
 .letter-divider { border-top: 1px solid #1e293b; margin: 1.5rem 0; position: relative; display: flex; justify-content: center; }
 .letter-divider span { background: #12161f; color: #1e3a8a; position: absolute; top: -10px; padding: 0 10px; font-size: 0.8rem; }
@@ -280,13 +276,13 @@ html, body {
 /* =============================================
    APPLE MUSIC STYLE PLAYER
    ============================================= */
-.player-container { position: relative; width: 100%; max-width: 320px; margin: 2rem auto; z-index: 10; }
+.player-container { position: relative; width: 100%; max-width: 360px; margin: 1.5rem auto; z-index: 10; }
 .vinyl-record-container { position: absolute; top: -40px; left: -20px; width: 120px; height: 120px; z-index: -1; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.6)); }
 @keyframes spinVinyl { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 .vinyl-spin { animation: spinVinyl 4s linear infinite; }
 .vinyl-paused { animation-play-state: paused; }
 
-.music-player-card { background: #0f172a; border: 1px solid #1e293b; border-radius: 24px; padding: 20px; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6); display: flex; flex-direction: column; }
+.music-player-card { background: #0f172a; border: 1px solid #1e293b; border-radius: 24px; padding: 24px; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6); display: flex; flex-direction: column; }
 .player-cover { width: 100%; aspect-ratio: 1/1; background: #1e293b; border-radius: 12px; margin-bottom: 20px; overflow: hidden; position: relative; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
 .player-info { text-align: left; margin-bottom: 20px; }
 .player-title { color: white; font-size: 1.2rem; font-weight: bold; margin-bottom: 4px; font-family: 'Cairo', 'Nunito', sans-serif;}
@@ -295,10 +291,10 @@ html, body {
 .ios-slider { -webkit-appearance: none; width: 100%; height: 4px; background: #1e293b; border-radius: 2px; outline: none; cursor: pointer; margin-bottom: 8px; }
 .ios-slider::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 12px; height: 12px; border-radius: 50%; background: #38bdf8; cursor: pointer; }
 .time-labels { display: flex; justify-content: space-between; color: #94a3b8; font-size: 0.75rem; font-weight: bold; }
-.player-controls { display: flex; justify-content: center; align-items: center; gap: 30px; margin-bottom: 15px; }
+.player-controls { display: flex; justify-content: center; align-items: center; gap: 35px; margin-bottom: 20px; }
 .control-btn { background: none; border: none; color: white; cursor: pointer; display: flex; justify-content: center; align-items: center; transition: transform 0.2s; }
 .control-btn:hover { transform: scale(1.1); color: #38bdf8; }
-.play-pause-circle { width: 50px; height: 50px; background: #38bdf8; border-radius: 50%; color: #0f172a; display: flex; justify-content: center; align-items: center; box-shadow: 0 5px 15px rgba(56, 189, 248, 0.3); }
+.play-pause-circle { width: 60px; height: 60px; background: #38bdf8; border-radius: 50%; color: #0f172a; display: flex; justify-content: center; align-items: center; box-shadow: 0 5px 15px rgba(56, 189, 248, 0.3); }
 .volume-container { display: flex; align-items: center; gap: 10px; color: #94a3b8; }
 .volume-container svg { width: 14px; height: 14px; fill: currentColor; }
 
@@ -307,17 +303,15 @@ html, body {
    ============================================= */
 @media (max-width: 480px) {
   .corners-overlay, .side-text { display: none; }
-  /* تقليل المساحات الفاضية عشان مفيش زرار يستخبى */
   .content-wrapper { padding-top: 4vh; padding-bottom: 60px; } 
   
-  /* تصغير حجم المشغل على الموبايل عشان الزرار اللي تحته يظهر بدون سكرول */
-  .player-container { margin: 1rem auto; max-width: 260px; }
-  .music-player-card { padding: 15px; }
-  .player-cover { margin-bottom: 12px; }
-  .timeline-container { margin-bottom: 12px; }
-  .player-controls { margin-bottom: 10px; gap: 20px; }
-  .play-pause-circle { width: 45px; height: 45px; }
+  /* رجعنا حجم المشغل كبير جداً زي الصورة بالظبط مع مسافات مريحة */
+  .player-container { margin: 1rem auto; max-width: 90%; }
+  .music-player-card { padding: 22px; }
+  .player-cover { margin-bottom: 20px; }
+  .timeline-container { margin-bottom: 15px; }
+  .player-controls { margin-bottom: 15px; gap: 30px; }
+  .play-pause-circle { width: 60px; height: 60px; }
   
-  /* تصغير العناوين شوية عشان تناسب الموبايل وتكون زي الصورة */
   .gift-title { font-size: 2.6rem; }
 }
